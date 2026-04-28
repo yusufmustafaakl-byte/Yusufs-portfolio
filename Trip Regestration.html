@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+    <audio
+    autoplay loop src="Saltwater_at_Sunrise.mp3"></audio>
+    <video autoplay muted loop id="bg-video">
+    <source src="Tropical_Beach_Video_Generation.mp4" type="video/mp4">
+</video>
+    <br>
+    <form action="#" ><h1>prepare your next trip with me </h1>
+        <header>
+       <div class="logo-text">
+  <span>Yusuf's</span>Protfolio
+</div>
+        </header>
+        <p>please take a moment to get in touch </p>
+        
+        <div class="column">
+            <div>
+                <label for="name">Fullname </label>
+                <input type="text"  id = "name" placeholder="Please Enter your fullname " required>
+            </div>
+            <div>
+                <label for="email">email</label>
+                <input type="email"  id = "email" placeholder="Enter a vaild email" required>
+            </div>
+            <div>
+                <label for="phone">phone number</label>
+                <input type="phone"  id = "phone" placeholder="Enter a vaild number" required>
+            </div>
+            <div>
+                <label for="Travelers">Number of Travelers</label>
+                <input type="number"  id = "Travelers" placeholder="How many travelers are there  " required>
+            </div>
+            <div>
+                <label for="adults"> Number of Adults </label>
+                <input type="number"  id = "Adults" placeholder="how many adults are there " required>
+            </div>
+            <div>
+                <label for="children">Number of Children </label>
+                <input type="number"  id = "children" placeholder="how many children are there " required>
+            </div>
+            
+           <div>
+            <label for="gender">gender  </label>
+            
+            <label class="inline-label" for="male">male</label>
+            <input type="radio" name="gender" id="male">
+
+            <label class="inline-label" for="female">female</label>
+            <input type="radio" name="gender" id="female">
+          </div>
+          <div>  <label  for="date">Arrival date</label>
+                 <input type="date" name="Arrival" id="Arrival" required />
+           
+          </div>
+           <div>  <label  for="date">Departure date</label>
+                 <input type="date" name="Departure" id="Departure" required />
+           
+          </div>
+           <div>  <label  for="file">passport</label>
+                 <input type="file" name="file" id="file"  required/>
+           
+          </div>
+                   
+                
+            </div>
+           
+        </div> 
+        <div> 
+            <label for="Cities">which city do you want to stay in ?</label>
+             <select name="Cities" id="Cities" required> 
+              <option value="">Choose one</option>
+                    <option value="Luxor">Luxor</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Alexandria">Alexandria</option>
+                    <option value="Aswan">Aswan</option>
+                    <option value="Sohag">Sohag</option>
+                    <option value="Sharm El-Sheikah">Sharm El-Sheikah</option>
+                    <option value="Minya">Minya</option>
+                    <option value="Giza">Giza</option>
+                    <option value="Suez">Suez</option>
+                    <option value="Hurghada">Hurghada</option>
+                    <option value="Faiyum"> Faiyum</option>
+                    <option value="Minya">Minya</option>
+                    </select >
+        </div>
+        <div>
+                    <label for="services">please choose the services that you need</label>
+
+                     <div>
+                     <input type="checkbox"  id = "airline tickects"  >
+                     <label class="inline-label" for="Airline Tickects">airline tickects</label>
+                     </div>
+                     <div>
+                    <input type="checkbox" name="Hotel-Accomadations" id="Hotel-Accomadations">
+                    <label class="inline-label" for="Hotel-Accomadations">Hotel Accomadations</label>
+                </div>
+                     <div>
+                     <input type="checkbox"  id = "rental-car"  >
+                     <label class="inline-label" for="rentel-car">Rental-car</label>
+                     </div>
+                     <div>
+                        <div >
+                <label>
+                    How will you travel?
+                </label>
+                <div>
+                    <input type="radio" name="How-will-you-travel" id="Plane" value="Plane">
+                    <label class="inline-label" for="Plane">Plane</label>
+                </div>
+
+                <div>
+                    <input type="radio" name="How-will-you-travel" id="Train" value="Train">
+                    <label class="inline-label" for="Train">Train</label>
+                </div>
+                <div>
+                    <input type="radio" name="How-will-you-travel" id="Bus" value="Bus">
+                    <label class="inline-label" for="Bus">Bus</label>
+                </div>
+                <div>
+                    <input type="radio" name="How-will-you-travel" id="Car" value="Car">
+                    <label class="inline-label" for="Car">Car</label>
+                </div>
+
+            </div>
+
+                        <label for="Do You Prefer All-Inclusive">Do You Prefer All-Inclusive</label>
+                        <label class="inline-label" for="yes">Yes</label>
+                         <input type="radio" name="Do You Prefer All-Inclusive?" id="yes">
+
+
+                         <label class="inline-label" for="no">No</label>
+                         <input type="radio" name="Do You Prefer All-Inclusive?" id="no">
+                     </div>
+                     <div>
+                <label>
+                    What kind of payment arrangement would you like?
+                </label>
+                <div>
+                    <input type="radio" name="What-kind-of-payment" id="BOOK-NOW" value="BOOK NOW, PAY NOW">
+                    <label class="inline-label" for="BOOK-NOW">BOOK NOW, PAY NOW</label>
+                </div>
+                <div>
+                    <input type="radio" name="What-kind-of-payment" id="DEPOSIT-NOW" value="DEPOSIT NOW">
+                    <label class="inline-label" for="DEPOSIT-NOW">DEPOSIT NOW, PAY INSTALLMENTS</label>
+                </div>
+            </div>
+             <div>
+                <label>
+                    How would you like to be contacted?
+                </label>
+                <div>
+                    <input type="radio" name="How-would-you-like-to-be-contacted" id="Email" value="Email">
+                    <label class="inline-label" for="Email">Email</label>
+                </div>
+                <div>
+                    <input type="radio" name="How-would-you-like-to-be-contacted" id="Phone" value="Phone">
+                    <label class="inline-label" for="Phone">Phone</label>
+                </div>
+                <div>
+                    <input type="radio" name="How-would-you-like-to-be-contacted" id="Text" value="Text">
+                    <label class="inline-label" for="Text">Text Messaging</label>
+                </div>
+            </div>
+             <div>
+                <label for="url">Personal Website</label>
+                <input type="url" name="url" id="url">
+            </div>
+             <div>
+                <label for="the-message">Leave a Message</label>
+                <textarea name="message" id="the-message" 
+                rows="4"
+                cols="97"></textarea>
+            </div>
+            <div>
+                <label>
+                    <input type="checkbox" name="newsletter" value="yes"> Join our mailing list?
+                </label>
+            </div>
+                     
+                    
+       </div>
+       <input type="submit"value="Submit">
+       <input type="reset"value="reset">
+       
+    </form>
+    <br>
+    
+ 
+</body>
+
+</html>
